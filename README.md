@@ -398,9 +398,3 @@ Durante futuras revisões, estes prompts podem ser reutilizados:
 - Google NotebookLM
 - GitHub
 - Markdown
-
----
-
-## 📄 Licença
-
-Projeto desenvolvido para fins educacionais durante os desafios da **Digital Innovation One (DIO)**.

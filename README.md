@@ -393,14 +393,6 @@ Durante futuras revisões, estes prompts podem ser reutilizados:
 
 ---
 
-# 🚀 Conclusão
-
-O NotebookLM mostrou-se uma excelente ferramenta para transformar diversas fontes de estudo em um material organizado e interativo. A possibilidade de realizar perguntas específicas, comparar tecnologias e consolidar o conhecimento acelerou significativamente o aprendizado sobre Arquitetura Orientada a Eventos e escalabilidade de microsserviços.
-
-Além de servir como guia de estudos, este material também funciona como referência para consultas futuras durante projetos envolvendo sistemas distribuídos.
-
----
-
 ## 🛠 Tecnologias
 
 - Google NotebookLM
